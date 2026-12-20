@@ -1,0 +1,2665 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CGLPrep 2026 — SSC CGL Tier-1 All Shifts Revision &amp; Practice</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    /* =========================================
+       1. DESIGN TOKENS — ACADEMIC EDTECH THEME
+    ========================================= */
+    :root {
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+      /* Light Theme (Default — High-Clarity Study Mode) */
+      --bg-page: #f5f7fb;
+      --bg-surface: #ffffff;
+      --bg-elevated: #f8fafc;
+      --bg-hover: #eef2ff;
+      --bg-glass: rgba(255, 255, 255, 0.86);
+
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+
+      --border-subtle: rgba(15, 23, 42, 0.08);
+      --border-strong: rgba(15, 23, 42, 0.16);
+
+      /* Primary Brand Accent: Royal Indigo */
+      --accent: #4338ca;
+      --accent-hover: #3730a3;
+      --accent-soft: rgba(67, 56, 202, 0.1);
+      --accent-glow: rgba(67, 56, 202, 0.24);
+
+      /* Semantic Exam Colors */
+      --emerald: #059669;
+      --emerald-soft: rgba(5, 150, 105, 0.12);
+      --amber: #d97706;
+      --amber-soft: rgba(217, 119, 6, 0.13);
+      --rose: #e11d48;
+      --rose-soft: rgba(225, 29, 72, 0.12);
+      --violet: #7c3aed;
+      --violet-soft: rgba(124, 58, 237, 0.12);
+      --sky: #0284c7;
+      --sky-soft: rgba(2, 132, 199, 0.12);
+
+      --shadow-xs: 0 2px 8px rgba(15, 23, 42, 0.04);
+      --shadow-sm: 0 6px 18px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 14px 32px rgba(15, 23, 42, 0.1);
+      --shadow-lg: 0 24px 56px rgba(15, 23, 42, 0.16);
+
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --radius-full: 9999px;
+
+      --ease-fast: 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-smooth: 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+      --header-h: 70px;
+    }
+
+    /* Dark Theme (Late-Night Focus Mode) */
+    [data-theme="dark"] {
+      --bg-page: #0b1020;
+      --bg-surface: #12182b;
+      --bg-elevated: #182038;
+      --bg-hover: #212c4d;
+      --bg-glass: rgba(11, 16, 32, 0.84);
+
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+
+      --border-subtle: rgba(148, 163, 184, 0.12);
+      --border-strong: rgba(148, 163, 184, 0.24);
+
+      --accent: #6366f1;
+      --accent-hover: #818cf8;
+      --accent-soft: rgba(99, 102, 241, 0.18);
+      --accent-glow: rgba(99, 102, 241, 0.36);
+
+      --emerald: #10b981;
+      --emerald-soft: rgba(16, 185, 129, 0.16);
+      --amber: #f59e0b;
+      --amber-soft: rgba(245, 158, 11, 0.16);
+      --rose: #f43f5e;
+      --rose-soft: rgba(244, 63, 94, 0.16);
+      --violet: #a78bfa;
+      --violet-soft: rgba(167, 139, 250, 0.16);
+      --sky: #38bdf8;
+      --sky-soft: rgba(56, 189, 248, 0.16);
+
+      --shadow-xs: 0 2px 8px rgba(0, 0, 0, 0.25);
+      --shadow-sm: 0 8px 22px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 16px 38px rgba(0, 0, 0, 0.5);
+      --shadow-lg: 0 26px 64px rgba(0, 0, 0, 0.65);
+    }
+
+    /* =========================================
+       2. BASE & RESET
+    ========================================= */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.55;
+      min-height: 100vh;
+      overflow-x: hidden;
+      transition: background-color var(--ease-smooth), color var(--ease-smooth);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body.lock-scroll {
+      overflow: hidden;
+    }
+
+    button, input, select {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 99px; }
+
+    /* =========================================
+       3. REUSABLE BUTTONS & BADGES
+    ========================================= */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: var(--radius-md);
+      font-size: 0.88rem;
+      font-weight: 700;
+      border: 1px solid transparent;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: transform var(--ease-fast), background-color var(--ease-fast), border-color var(--ease-fast), box-shadow var(--ease-fast), color var(--ease-fast);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px) scale(1.025);
+    }
+
+    .btn:active {
+      transform: translateY(0) scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 6px 18px var(--accent-glow);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      box-shadow: 0 10px 24px var(--accent-glow);
+    }
+
+    .btn-secondary {
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-hover);
+      border-color: var(--accent);
+    }
+
+    .btn-soft {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .btn-soft:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .btn-success {
+      background: var(--emerald);
+      color: #fff;
+    }
+
+    .btn-sm {
+      padding: 7px 13px;
+      font-size: 0.8rem;
+      border-radius: 10px;
+    }
+
+    .icon-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-surface);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform var(--ease-fast), background-color var(--ease-fast), border-color var(--ease-fast);
+    }
+
+    .icon-btn:hover {
+      transform: scale(1.08);
+      background: var(--bg-hover);
+      border-color: var(--accent);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: var(--radius-full);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .badge-indigo { background: var(--accent-soft); color: var(--accent); }
+    .badge-emerald { background: var(--emerald-soft); color: var(--emerald); }
+    .badge-amber { background: var(--amber-soft); color: var(--amber); }
+    .badge-rose { background: var(--rose-soft); color: var(--rose); }
+    .badge-sky { background: var(--sky-soft); color: var(--sky); }
+    .badge-violet { background: var(--violet-soft); color: var(--violet); }
+
+    /* =========================================
+       4. HEADER & NAVIGATION
+    ========================================= */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      height: var(--header-h);
+      background: var(--bg-glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border-subtle);
+      transition: background-color var(--ease-smooth), border-color var(--ease-smooth);
+    }
+
+    .header-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.2rem;
+      letter-spacing: -0.025em;
+      transition: transform var(--ease-fast);
+    }
+
+    .brand:hover { transform: scale(1.03); }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, var(--accent), #7c3aed);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 0.9rem;
+      box-shadow: 0 6px 16px var(--accent-glow);
+    }
+
+    .brand-sub {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+
+    .desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .nav-link {
+      padding: 8px 14px;
+      border-radius: var(--radius-full);
+      border: none;
+      background: transparent;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: color var(--ease-fast), background-color var(--ease-fast), transform var(--ease-fast);
+    }
+
+    .nav-link:hover, .nav-link.active {
+      color: var(--accent);
+      background: var(--accent-soft);
+      transform: translateY(-1px);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .theme-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      height: 40px;
+      padding: 0 14px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-surface);
+      cursor: pointer;
+      font-size: 0.82rem;
+      font-weight: 700;
+      box-shadow: var(--shadow-xs);
+      transition: transform var(--ease-fast), border-color var(--ease-fast), background-color var(--ease-fast);
+    }
+
+    .theme-switch:hover {
+      transform: scale(1.05);
+      border-color: var(--accent);
+      background: var(--bg-hover);
+    }
+
+    .bookmark-nav-btn {
+      position: relative;
+    }
+
+    .count-pill {
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      min-width: 18px;
+      height: 18px;
+      padding: 0 5px;
+      border-radius: 99px;
+      background: var(--rose);
+      color: #fff;
+      font-size: 0.68rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transform: scale(0.5);
+      transition: opacity var(--ease-fast), transform var(--ease-fast);
+    }
+
+    .count-pill.visible { opacity: 1; transform: scale(1); }
+
+    .mobile-menu-btn { display: none; }
+
+    /* Mobile Drawer */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 190;
+      background: rgba(15, 23, 42, 0.55);
+      backdrop-filter: blur(5px);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.25s ease, visibility 0.25s ease;
+    }
+
+    .drawer-backdrop.open { opacity: 1; visibility: visible; }
+
+    .mobile-drawer {
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: min(300px, 84vw);
+      z-index: 200;
+      background: var(--bg-surface);
+      border-right: 1px solid var(--border-subtle);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      transform: translateX(-100%);
+      transition: transform var(--ease-smooth);
+    }
+
+    .mobile-drawer.open { transform: translateX(0); }
+
+    .drawer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .drawer-links .nav-link {
+      text-align: left;
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+    }
+
+    /* =========================================
+       5. HERO & EXAM PATTERN OVERVIEW
+    ========================================= */
+    .main {
+      padding: 28px 0 68px;
+    }
+
+    .hero {
+      position: relative;
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      margin-bottom: 28px;
+      overflow: hidden;
+      background: linear-gradient(135deg, #1e1b4b 0%, #312e81 48%, #0f172a 100%);
+      color: #ffffff;
+      box-shadow: var(--shadow-md);
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 28px;
+      align-items: center;
+      isolation: isolate;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        radial-gradient(circle at 85% 18%, rgba(99, 102, 241, 0.55), transparent 46%),
+        radial-gradient(circle at 12% 88%, rgba(16, 185, 129, 0.28), transparent 44%);
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: var(--radius-full);
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 0.76rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.65rem, 3vw, 2.4rem);
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.025em;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      font-size: 0.95rem;
+      color: rgba(255, 255, 255, 0.82);
+      margin-bottom: 22px;
+      max-width: 560px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-btn-light {
+      background: #ffffff;
+      color: #1e1b4b;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
+    }
+
+    .hero-btn-light:hover {
+      background: #eef2ff;
+    }
+
+    .hero-btn-outline {
+      background: rgba(255, 255, 255, 0.12);
+      color: #fff;
+      border-color: rgba(255, 255, 255, 0.28);
+    }
+
+    .hero-btn-outline:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    /* Exam Pattern Quick Spec Card */
+    .pattern-card {
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(12px);
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+
+    .pattern-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #c7d2fe;
+      margin-bottom: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .pattern-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .pattern-stat {
+      background: rgba(15, 23, 42, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 10px;
+      padding: 11px 13px;
+      transition: transform var(--ease-fast), background-color var(--ease-fast);
+    }
+
+    .pattern-stat:hover {
+      transform: translateY(-2px) scale(1.03);
+      background: rgba(15, 23, 42, 0.52);
+    }
+
+    .pattern-stat strong {
+      display: block;
+      font-size: 1.05rem;
+      font-family: var(--font-mono);
+      color: #fff;
+    }
+
+    .pattern-stat span {
+      font-size: 0.74rem;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    /* =========================================
+       6. PROGRESS KPI STRIP
+    ========================================= */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 30px;
+    }
+
+    .kpi-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-xs);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      transition: transform var(--ease-smooth), box-shadow var(--ease-smooth), border-color var(--ease-fast);
+    }
+
+    .kpi-card:hover {
+      transform: translateY(-4px) scale(1.025);
+      box-shadow: var(--shadow-sm);
+      border-color: var(--accent);
+    }
+
+    .kpi-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      flex-shrink: 0;
+    }
+
+    .kpi-val {
+      font-size: 1.35rem;
+      font-weight: 800;
+      font-family: var(--font-mono);
+      line-height: 1.15;
+    }
+
+    .kpi-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* =========================================
+       7. SECTION-WISE PRACTICE CARDS
+    ========================================= */
+    .section-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .section-subtitle {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+    }
+
+    .subjects-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .subject-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: var(--shadow-xs);
+      transition: transform var(--ease-smooth), box-shadow var(--ease-smooth), border-color var(--ease-fast);
+    }
+
+    .subject-card:hover {
+      transform: translateY(-6px) scale(1.03);
+      box-shadow: var(--shadow-md);
+      border-color: var(--accent);
+    }
+
+    .subject-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .subject-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      transition: transform var(--ease-fast);
+    }
+
+    .subject-card:hover .subject-icon {
+      transform: scale(1.12) rotate(-5deg);
+    }
+
+    .subject-card h3 {
+      font-size: 1rem;
+      font-weight: 800;
+    }
+
+    .subject-card p {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      flex: 1;
+    }
+
+    .subject-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 10px;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    /* =========================================
+       8. SHIFT FILTER BAR & SEARCH
+    ========================================= */
+    .filter-panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow-xs);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .filter-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .search-box {
+      position: relative;
+      flex: 1;
+      min-width: 220px;
+    }
+
+    .search-box input {
+      width: 100%;
+      height: 42px;
+      padding: 0 38px 0 40px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-elevated);
+      font-size: 0.88rem;
+      outline: none;
+      transition: border-color var(--ease-fast), box-shadow var(--ease-fast);
+    }
+
+    .search-box input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .search-box svg {
+      position: absolute;
+      left: 13px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .filter-selects {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .select-control {
+      height: 42px;
+      padding: 0 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-elevated);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      outline: none;
+    }
+
+    .select-control:focus { border-color: var(--accent); }
+
+    .shift-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill-btn {
+      padding: 7px 14px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-elevated);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: transform var(--ease-fast), background-color var(--ease-fast), color var(--ease-fast), border-color var(--ease-fast);
+    }
+
+    .pill-btn:hover {
+      transform: translateY(-2px) scale(1.04);
+      border-color: var(--accent);
+      color: var(--text-primary);
+    }
+
+    .pill-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+      box-shadow: 0 4px 12px var(--accent-glow);
+    }
+
+    /* =========================================
+       9. ALL SHIFTS PAPER GRID (HOVER/SCALE)
+    ========================================= */
+    .shifts-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .shift-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      box-shadow: var(--shadow-xs);
+      position: relative;
+      overflow: hidden;
+      transition: transform var(--ease-smooth), box-shadow var(--ease-smooth), border-color var(--ease-fast);
+      will-change: transform;
+    }
+
+    .shift-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent), #7c3aed);
+      opacity: 0.75;
+      transition: opacity var(--ease-fast), height var(--ease-fast);
+    }
+
+    .shift-card:hover {
+      transform: translateY(-6px) scale(1.025);
+      box-shadow: var(--shadow-md);
+      border-color: var(--accent);
+    }
+
+    .shift-card:hover::before {
+      opacity: 1;
+      height: 5px;
+    }
+
+    .shift-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .shift-date {
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+    }
+
+    .shift-time {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .shift-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .shift-meta {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      padding: 11px 12px;
+      border-radius: 10px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      text-align: center;
+    }
+
+    .shift-meta strong {
+      display: block;
+      font-size: 0.88rem;
+      font-family: var(--font-mono);
+    }
+
+    .shift-meta span {
+      font-size: 0.69rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .shift-score-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--emerald);
+      background: var(--emerald-soft);
+      padding: 7px 11px;
+      border-radius: 8px;
+    }
+
+    .shift-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: auto;
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 56px 20px;
+      background: var(--bg-surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-lg);
+    }
+
+    /* =========================================
+       10. CBT EXAM & REVISION WORKSPACE MODAL
+    ========================================= */
+    .cbt-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: var(--bg-page);
+      display: flex;
+      flex-direction: column;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(18px);
+      transition: opacity 0.26s ease, visibility 0.26s ease, transform 0.26s ease;
+    }
+
+    .cbt-overlay.open {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .cbt-header {
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .cbt-title-wrap h2 {
+      font-size: 1.05rem;
+      font-weight: 800;
+    }
+
+    .cbt-title-wrap span {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .cbt-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .timer-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 14px;
+      border-radius: var(--radius-full);
+      background: var(--amber-soft);
+      color: var(--amber);
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: 0.88rem;
+      border: 1px solid rgba(217, 119, 6, 0.25);
+    }
+
+    .cbt-sections-bar {
+      background: var(--bg-elevated);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 10px 24px;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+    }
+
+    .sec-tab {
+      flex-shrink: 0;
+      padding: 7px 14px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-surface);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: transform var(--ease-fast), background-color var(--ease-fast), color var(--ease-fast);
+    }
+
+    .sec-tab:hover { transform: scale(1.03); }
+
+    .sec-tab.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .cbt-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 24px;
+      display: grid;
+      grid-template-columns: 1fr 310px;
+      gap: 22px;
+      max-width: 1380px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .question-pane {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: var(--shadow-xs);
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .q-meta-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .q-number {
+      font-weight: 800;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .q-text {
+      font-size: 1.04rem;
+      font-weight: 600;
+      line-height: 1.65;
+    }
+
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .option-btn {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      width: 100%;
+      text-align: left;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      border: 1.5px solid var(--border-subtle);
+      background: var(--bg-elevated);
+      cursor: pointer;
+      font-size: 0.94rem;
+      font-weight: 500;
+      transition: transform var(--ease-fast), border-color var(--ease-fast), background-color var(--ease-fast), box-shadow var(--ease-fast);
+    }
+
+    .option-btn:hover {
+      transform: translateX(4px) scale(1.01);
+      border-color: var(--accent);
+      background: var(--bg-hover);
+    }
+
+    .option-btn.selected {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      font-weight: 700;
+    }
+
+    .option-btn.correct {
+      border-color: var(--emerald);
+      background: var(--emerald-soft);
+      color: var(--text-primary);
+      font-weight: 700;
+    }
+
+    .option-btn.wrong {
+      border-color: var(--rose);
+      background: var(--rose-soft);
+      font-weight: 700;
+    }
+
+    .opt-letter {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 0.82rem;
+      flex-shrink: 0;
+    }
+
+    .option-btn.selected .opt-letter { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .option-btn.correct .opt-letter { background: var(--emerald); color: #fff; border-color: var(--emerald); }
+    .option-btn.wrong .opt-letter { background: var(--rose); color: #fff; border-color: var(--rose); }
+
+    .solution-box {
+      padding: 16px 18px;
+      border-radius: var(--radius-md);
+      background: var(--emerald-soft);
+      border: 1px solid rgba(5, 150, 105, 0.3);
+      font-size: 0.9rem;
+      display: none;
+    }
+
+    .solution-box.visible { display: block; }
+
+    .solution-box strong {
+      display: block;
+      color: var(--emerald);
+      margin-bottom: 5px;
+      font-size: 0.86rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .q-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-subtle);
+      margin-top: auto;
+    }
+
+    /* Sticky Question Palette Sidebar */
+    .palette-pane {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-xs);
+      height: fit-content;
+      position: sticky;
+      top: 0;
+    }
+
+    .palette-pane h3 {
+      font-size: 0.95rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .palette-legend {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      font-size: 0.74rem;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+    }
+
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 3px;
+      flex-shrink: 0;
+    }
+
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .pal-btn {
+      height: 38px;
+      border-radius: 9px;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-elevated);
+      font-size: 0.82rem;
+      font-weight: 700;
+      font-family: var(--font-mono);
+      cursor: pointer;
+      transition: transform var(--ease-fast), background-color var(--ease-fast), color var(--ease-fast);
+    }
+
+    .pal-btn:hover { transform: scale(1.1); }
+    .pal-btn.current { outline: 2.5px solid var(--accent); outline-offset: 2px; }
+    .pal-btn.answered { background: var(--emerald); color: #fff; border-color: var(--emerald); }
+    .pal-btn.review { background: var(--violet); color: #fff; border-color: var(--violet); }
+    .pal-btn.wrong-rev { background: var(--rose); color: #fff; border-color: var(--rose); }
+
+    /* Scorecard View */
+    .scorecard {
+      grid-column: 1 / -1;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      max-width: 820px;
+      width: 100%;
+      margin: 0 auto;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+    }
+
+    .score-ring {
+      width: 132px;
+      height: 132px;
+      border-radius: 50%;
+      margin: 0 auto 18px;
+      background: var(--accent-soft);
+      border: 5px solid var(--accent);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-mono);
+    }
+
+    .score-ring strong { font-size: 1.85rem; color: var(--accent); }
+    .score-ring span { font-size: 0.78rem; color: var(--text-muted); font-weight: 700; }
+
+    .score-stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin: 24px 0;
+    }
+
+    .score-stat-box {
+      padding: 14px;
+      border-radius: var(--radius-md);
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .score-stat-box strong {
+      display: block;
+      font-size: 1.25rem;
+      font-family: var(--font-mono);
+    }
+
+    .score-stat-box span { font-size: 0.76rem; color: var(--text-muted); font-weight: 600; }
+
+    /* Bookmarks Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 1100;
+      background: rgba(15, 23, 42, 0.65);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.22s ease, visibility 0.22s ease;
+    }
+
+    .modal-backdrop.open { opacity: 1; visibility: visible; }
+
+    .modal-box {
+      width: 100%;
+      max-width: 720px;
+      max-height: 85vh;
+      overflow-y: auto;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .bookmark-item {
+      padding: 16px;
+      border-radius: var(--radius-md);
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      margin-bottom: 12px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      z-index: 1500;
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      border: 1px solid var(--border-strong);
+      border-left: 4px solid var(--accent);
+      padding: 12px 18px;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      font-size: 0.86rem;
+      font-weight: 700;
+      opacity: 0;
+      transform: translateY(16px);
+      pointer-events: none;
+      transition: opacity 0.24s ease, transform 0.24s ease;
+    }
+
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    /* Footer */
+    .footer {
+      border-top: 1px solid var(--border-subtle);
+      background: var(--bg-surface);
+      padding: 36px 0;
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    /* =========================================
+       11. RESPONSIVE BREAKPOINTS
+    ========================================= */
+    @media (max-width: 1120px) {
+      .hero { grid-template-columns: 1fr; padding: 28px; }
+      .kpi-grid, .subjects-grid { grid-template-columns: repeat(2, 1fr); }
+      .shifts-grid { grid-template-columns: repeat(2, 1fr); }
+      .desktop-nav { display: none; }
+      .mobile-menu-btn { display: inline-flex; }
+    }
+
+    @media (max-width: 900px) {
+      .cbt-body { grid-template-columns: 1fr; padding: 16px; }
+      .palette-pane { position: static; }
+      .score-stats { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 640px) {
+      .container { padding: 0 14px; }
+      .hero { padding: 22px 18px; }
+      .kpi-grid, .subjects-grid, .shifts-grid { grid-template-columns: 1fr; }
+      .shift-actions { grid-template-columns: 1fr; }
+      .theme-label { display: none; }
+      .brand-sub { display: none; }
+      .cbt-header { padding: 12px 14px; }
+      .question-pane { padding: 18px; }
+      .palette-grid { grid-template-columns: repeat(5, 1fr); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="container header-inner">
+      <div style="display:flex;align-items:center;gap:10px;">
+        <button class="icon-btn mobile-menu-btn" id="openDrawerBtn" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <a href="#" class="brand">
+          <span class="brand-icon">CGL</span>
+          <div>
+            <span>CGLPrep 2026</span>
+            <span class="brand-sub">Tier-1 All Shifts Archive</span>
+          </div>
+        </a>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#shiftsSection" class="nav-link active">All 2026 Shifts</a>
+        <a href="#subjectsSection" class="nav-link">Subject-Wise</a>
+        <button class="nav-link" id="navQuickTest">Quick Mock CBT</button>
+        <button class="nav-link" id="navBookmarks">Revision Notebook</button>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn bookmark-nav-btn" id="openBookmarksBtn" title="Saved Revision Questions" aria-label="Saved Revision Questions">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <span class="count-pill" id="bookmarkCountPill">0</span>
+        </button>
+
+        <button class="theme-switch" id="themeToggle" aria-label="Toggle Light and Dark Mode">
+          <span id="themeIcon" aria-hidden="true">🌙</span>
+          <span class="theme-label" id="themeLabel">Dark Mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= MOBILE DRAWER ================= -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
+    <div style="display:flex;align-items:center;justify-content:space-between;padding-bottom:12px;border-bottom:1px solid var(--border-subtle);">
+      <div class="brand">
+        <span class="brand-icon">CGL</span>
+        <span>CGLPrep 2026</span>
+      </div>
+      <button class="icon-btn" id="closeDrawerBtn" aria-label="Close menu">✕</button>
+    </div>
+    <div class="drawer-links">
+      <a href="#shiftsSection" class="nav-link" id="drawerShiftsLink">📚 All 2026 Shifts</a>
+      <a href="#subjectsSection" class="nav-link" id="drawerSubjectsLink">🎯 Subject-Wise Practice</a>
+      <button class="nav-link" id="drawerQuickTest">⏱️ Start CBT Mock Test</button>
+      <button class="nav-link" id="drawerBookmarks">🔖 Revision Notebook</button>
+    </div>
+  </aside>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main class="container main">
+
+    <!-- Hero Banner -->
+    <section class="hero">
+      <div>
+        <span class="hero-eyebrow">⚡ SSC CGL Tier-1 2026 • 30 Sept – 30 Oct Archive</span>
+        <h1>Master Every Shift of SSC CGL Tier-1 2026</h1>
+        <p>
+          Practice authentic shift-wise papers in real Computer-Based Test (CBT) mode with 15-minute sectional timing, negative marking (−0.50), instant solutions, and a smart revision notebook.
+        </p>
+        <div class="hero-actions">
+          <button class="btn hero-btn-light" id="heroStartLatestBtn">Start 30 Sept Shift 1 CBT</button>
+          <a href="#shiftsSection" class="btn hero-btn-outline">Browse All 36 Shifts</a>
+        </div>
+      </div>
+
+      <div class="pattern-card">
+        <div class="pattern-title">
+          <span>2026 Official Exam Pattern</span>
+          <span class="badge" style="background:rgba(16,185,129,0.22);color:#6ee7b7;">CBT Mode</span>
+        </div>
+        <div class="pattern-grid">
+          <div class="pattern-stat">
+            <strong>100 Qs / 200 M</strong>
+            <span>4 Sections × 25 Qs</span>
+          </div>
+          <div class="pattern-stat">
+            <strong>60 Mins</strong>
+            <span>15 Min Sectional Timer</span>
+          </div>
+          <div class="pattern-stat">
+            <strong>+2 / −0.50</strong>
+            <span>Tier-1 Marking Scheme</span>
+          </div>
+          <div class="pattern-stat">
+            <strong>3 Shifts / Day</strong>
+            <span>10 AM • 1:30 PM • 5 PM</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Progress KPI Strip -->
+    <section class="kpi-grid" aria-label="Your Revision Progress">
+      <div class="kpi-card">
+        <div class="kpi-icon" style="background:var(--accent-soft);color:var(--accent);">📄</div>
+        <div>
+          <div class="kpi-val" id="kpiAttempted">0 / 36</div>
+          <div class="kpi-label">Shifts Completed</div>
+        </div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-icon" style="background:var(--emerald-soft);color:var(--emerald);">🏆</div>
+        <div>
+          <div class="kpi-val" id="kpiAvgScore">--</div>
+          <div class="kpi-label">Avg. Scaled Score (/200)</div>
+        </div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-icon" style="background:var(--amber-soft);color:var(--amber);">🎯</div>
+        <div>
+          <div class="kpi-val" id="kpiAccuracy">--%</div>
+          <div class="kpi-label">Overall Accuracy</div>
+        </div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-icon" style="background:var(--rose-soft);color:var(--rose);">🔖</div>
+        <div>
+          <div class="kpi-val" id="kpiBookmarks">0</div>
+          <div class="kpi-label">Saved for Revision</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subject-Wise Quick Revision -->
+    <section id="subjectsSection">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Section-Wise Rapid Revision</h2>
+          <p class="section-subtitle">Jump straight into targeted 2026 Tier-1 topic drills (15-min sectional timer)</p>
+        </div>
+      </div>
+
+      <div class="subjects-grid">
+        <article class="subject-card" data-subject="Reasoning">
+          <div class="subject-top">
+            <div class="subject-icon" style="background:var(--violet-soft);color:var(--violet);">🧠</div>
+            <span class="badge badge-violet">25 Qs • 50 Marks</span>
+          </div>
+          <h3>General Intelligence &amp; Reasoning</h3>
+          <p>Syllogism, Coding-Decoding, Number Series, Mirror Images, Seating &amp; Analogy.</p>
+          <div class="subject-footer">
+            <span>Practice Section</span>
+            <span>→</span>
+          </div>
+        </article>
+
+        <article class="subject-card" data-subject="General Awareness">
+          <div class="subject-top">
+            <div class="subject-icon" style="background:var(--sky-soft);color:var(--sky);">🌍</div>
+            <span class="badge badge-sky">25 Qs • 50 Marks</span>
+          </div>
+          <h3>General Awareness</h3>
+          <p>Polity Articles, Static GK, Modern History, Science, Budget &amp; 2025–26 Current Affairs.</p>
+          <div class="subject-footer">
+            <span>Practice Section</span>
+            <span>→</span>
+          </div>
+        </article>
+
+        <article class="subject-card" data-subject="Quantitative Aptitude">
+          <div class="subject-top">
+            <div class="subject-icon" style="background:var(--amber-soft);color:var(--amber);">📐</div>
+            <span class="badge badge-amber">25 Qs • 50 Marks</span>
+          </div>
+          <h3>Quantitative Aptitude</h3>
+          <p>Trigonometry, Geometry, Algebra, Percentage, CI/SI, Time-Speed-Distance &amp; DI.</p>
+          <div class="subject-footer">
+            <span>Practice Section</span>
+            <span>→</span>
+          </div>
+        </article>
+
+        <article class="subject-card" data-subject="English Comprehension">
+          <div class="subject-top">
+            <div class="subject-icon" style="background:var(--emerald-soft);color:var(--emerald);">📖</div>
+            <span class="badge badge-emerald">25 Qs • 50 Marks</span>
+          </div>
+          <h3>English Comprehension</h3>
+          <p>Error Spotting, Cloze Test, Active/Passive, Idioms, Synonyms &amp; One-Word Substitution.</p>
+          <div class="subject-footer">
+            <span>Practice Section</span>
+            <span>→</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- All Shifts Directory -->
+    <section id="shiftsSection">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">SSC CGL Tier-1 2026 — All Shifts Papers</h2>
+          <p class="section-subtitle" id="shiftCountLabel">Showing 36 shifts across the 30 Sept – 30 Oct 2026 exam window</p>
+        </div>
+        <button class="btn btn-secondary btn-sm" id="resetFiltersBtn">Reset Filters</button>
+      </div>
+
+      <!-- Filter Panel -->
+      <div class="filter-panel">
+        <div class="filter-row">
+          <div class="search-box">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="searchInput" placeholder="Search by date (e.g., 14 Oct), shift, or difficulty..." autocomplete="off" />
+          </div>
+          <div class="filter-selects">
+            <select id="dateFilter" class="select-control" aria-label="Filter by Date">
+              <option value="ALL">All Exam Dates</option>
+            </select>
+            <select id="difficultyFilter" class="select-control" aria-label="Filter by Difficulty">
+              <option value="ALL">All Difficulty Levels</option>
+              <option value="Easy-Moderate">Easy–Moderate</option>
+              <option value="Moderate">Moderate</option>
+              <option value="Moderate-Tough">Moderate–Tough</option>
+            </select>
+            <select id="statusFilter" class="select-control" aria-label="Filter by Status">
+              <option value="ALL">All Statuses</option>
+              <option value="pending">Not Attempted</option>
+              <option value="completed">Completed</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="shift-pills" id="shiftPills" role="tablist" aria-label="Shift Filter">
+          <button class="pill-btn active" data-shift="ALL">All Shifts (36)</button>
+          <button class="pill-btn" data-shift="1">☀️ Shift 1 (10:00 – 11:00 AM)</button>
+          <button class="pill-btn" data-shift="2">🌤️ Shift 2 (1:30 – 2:30 PM)</button>
+          <button class="pill-btn" data-shift="3">🌆 Shift 3 (5:00 – 6:00 PM)</button>
+        </div>
+      </div>
+
+      <!-- Shifts Grid -->
+      <div class="shifts-grid" id="shiftsGrid"></div>
+    </section>
+  </main>
+
+  <!-- ================= CBT PRACTICE / REVISION OVERLAY ================= -->
+  <div class="cbt-overlay" id="cbtOverlay" role="dialog" aria-modal="true" aria-labelledby="cbtHeaderTitle">
+    <div class="cbt-header">
+      <div class="cbt-title-wrap">
+        <h2 id="cbtHeaderTitle">SSC CGL Tier-1 2026 — Shift Paper</h2>
+        <span id="cbtHeaderSub">Mode: Timed CBT • +2 / −0.50 Marking</span>
+      </div>
+      <div class="cbt-controls">
+        <div class="timer-box" id="cbtTimerBox">⏱️ <span id="cbtTimerText">15:00</span></div>
+        <button class="btn btn-soft btn-sm" id="toggleModeBtn">Switch to Revision Mode</button>
+        <button class="btn btn-success btn-sm" id="submitPaperBtn">Submit &amp; Analyze</button>
+        <button class="icon-btn" id="closeCbtBtn" aria-label="Exit practice">✕</button>
+      </div>
+    </div>
+
+    <div class="cbt-sections-bar" id="cbtSectionsBar"></div>
+
+    <div class="cbt-body" id="cbtBody">
+      <!-- Dynamic Question Pane & Palette rendered by JS -->
+    </div>
+  </div>
+
+  <!-- ================= BOOKMARKS / REVISION NOTEBOOK MODAL ================= -->
+  <div class="modal-backdrop" id="bookmarksBackdrop" role="dialog" aria-modal="true" aria-labelledby="bookmarksTitle">
+    <div class="modal-box">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--border-subtle);">
+        <div>
+          <h3 id="bookmarksTitle" style="font-size:1.2rem;font-weight:800;">🔖 Revision Notebook</h3>
+          <p style="font-size:0.82rem;color:var(--text-muted);">Questions you saved for quick last-minute Tier-1 revision</p>
+        </div>
+        <button class="icon-btn" id="closeBookmarksBtn" aria-label="Close notebook">✕</button>
+      </div>
+      <div id="bookmarksList"></div>
+    </div>
+  </div>
+
+  <!-- ================= TOAST ================= -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>CGLPrep 2026</strong> — Built for SSC CGL Tier-1 Aspirants (Previous Year Shift Practice &amp; Revision).
+      </div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;">
+        <span class="badge badge-indigo">Pattern: 2026 Sectional Timer</span>
+        <span class="badge badge-emerald">Offline-Ready Local Progress</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= APPLICATION JAVASCRIPT ================= -->
+  <script>
+    /* -----------------------------------------
+       1. SSC CGL TIER-1 2026 SHIFT CATALOG
+       Exam Window: 30 Sept – 30 Oct 2026 (3 Shifts/Day)
+    ----------------------------------------- */
+    const EXAM_DATES = [
+      '30 Sep 2026', '01 Oct 2026', '03 Oct 2026', '05 Oct 2026',
+      '07 Oct 2026', '10 Oct 2026', '13 Oct 2026', '16 Oct 2026',
+      '19 Oct 2026', '22 Oct 2026', '26 Oct 2026', '30 Oct 2026'
+    ];
+
+    const SHIFT_META = {
+      1: { label: 'Shift 1 (Morning)', time: '10:00 AM – 11:00 AM' },
+      2: { label: 'Shift 2 (Afternoon)', time: '1:30 PM – 2:30 PM' },
+      3: { label: 'Shift 3 (Evening)', time: '5:00 PM – 6:00 PM' }
+    };
+
+    const DIFFICULTIES = ['Easy-Moderate', 'Moderate', 'Moderate-Tough'];
+    const AVG_CUTOFFS = [142.5, 138.0, 134.5, 140.0, 136.5, 132.0];
+
+    // Generate all 36 shift papers cleanly (12 dates × 3 shifts)
+    const SHIFTS = [];
+    EXAM_DATES.forEach((date, dIdx) => {
+      [1, 2, 3].forEach((shiftNum, sIdx) => {
+        const idx = dIdx * 3 + sIdx;
+        SHIFTS.push({
+          id: `cgl2026-${dIdx + 1}-s${shiftNum}`,
+          date,
+          shiftNum,
+          shiftLabel: SHIFT_META[shiftNum].label,
+          time: SHIFT_META[shiftNum].time,
+          difficulty: DIFFICULTIES[(dIdx + sIdx) % DIFFICULTIES.length],
+          goodAttempts: `${76 + ((dIdx + sIdx) % 7)}–${83 + ((dIdx + sIdx) % 5)}`,
+          normScore: AVG_CUTOFFS[idx % AVG_CUTOFFS.length],
+          seed: idx
+        });
+      });
+    });
+
+    /* -----------------------------------------
+       2. SSC CGL TIER-1 QUESTION BANK (4 SECTIONS)
+       Drop full 100-question official JSON arrays here per shift.
+    ----------------------------------------- */
+    const SECTIONS = [
+      'Reasoning',
+      'General Awareness',
+      'Quantitative Aptitude',
+      'English Comprehension'
+    ];
+
+    const QUESTION_BANK = [
+      // --- GENERAL INTELLIGENCE & REASONING ---
+      {
+        id: 'R1', section: 'Reasoning',
+        q: 'Select the number from among the given options that can replace the question mark (?) in the following series: 14, 21, 35, 56, 84, ?',
+        options: ['112', '119', '126', '105'],
+        answer: 1,
+        explanation: 'Consecutive differences increase by multiples of 7: +7, +14, +21, +28, so the next difference is +35. 84 + 35 = 119.'
+      },
+      {
+        id: 'R2', section: 'Reasoning',
+        q: 'In a certain code language, "GOVERN" is written as "HPWFSO". How will "POLICY" be written in that same language?',
+        options: ['QPMJDZ', 'QPLJDZ', 'QPMJCZ', 'RPMJDZ'],
+        answer: 0,
+        explanation: 'Each letter shifts +1 forward in the English alphabet: P→Q, O→P, L→M, I→J, C→D, Y→Z → QPMJDZ.'
+      },
+      {
+        id: 'R3', section: 'Reasoning',
+        q: 'Statements: All pens are books. Some books are tables. Conclusions: (I) Some pens are tables. (II) Some tables are books.',
+        options: ['Only conclusion I follows', 'Only conclusion II follows', 'Both I and II follow', 'Neither I nor II follows'],
+        answer: 1,
+        explanation: 'No direct definite relation is given between pens and tables, so (I) does not follow. "Some books are tables" directly implies "Some tables are books", so only (II) follows.'
+      },
+      {
+        id: 'R4', section: 'Reasoning',
+        q: 'Select the option that is related to the third word in the same way as the second word is related to the first word: Seismograph : Earthquakes :: Anemometer : ?',
+        options: ['Atmospheric Pressure', 'Humidity', 'Wind Speed', 'Rainfall'],
+        answer: 2,
+        explanation: 'A seismograph measures earthquakes; similarly, an anemometer measures wind speed.'
+      },
+      {
+        id: 'R5', section: 'Reasoning',
+        q: 'If "+" means "÷", "−" means "×", "×" means "+", and "÷" means "−", what is the value of: 48 + 6 − 4 × 10 ÷ 5 ?',
+        options: ['37', '41', '32', '29'],
+        answer: 0,
+        explanation: 'Replacing operators gives: 48 ÷ 6 × 4 + 10 − 5. Applying BODMAS: 8 × 4 + 10 − 5 = 32 + 10 − 5 = 37.'
+      },
+
+      // --- GENERAL AWARENESS ---
+      {
+        id: 'GA1', section: 'General Awareness',
+        q: 'Which Article of the Constitution of India empowers the President to promulgate ordinances during the recess of Parliament?',
+        options: ['Article 110', 'Article 123', 'Article 143', 'Article 213'],
+        answer: 1,
+        explanation: 'Article 123 grants the President ordinance-making power when Parliament is not in session. (Article 213 grants the same power to State Governors.)'
+      },
+      {
+        id: 'GA2', section: 'General Awareness',
+        q: 'Which classical dance form of India is traditionally associated with the Sangeet Natak Akademi-recognized Sattriya monastic tradition of Assam?',
+        options: ['Manipuri', 'Odissi', 'Sattriya', 'Mohiniyattam'],
+        answer: 2,
+        explanation: 'Sattriya was introduced in the 15th century by Mahapurusha Srimanta Sankardev in the Vaishnava monasteries (Sattras) of Assam.'
+      },
+      {
+        id: 'GA3', section: 'General Awareness',
+        q: 'Which of the following is the SI unit of electrical conductance?',
+        options: ['Ohm', 'Siemens', 'Henry', 'Tesla'],
+        answer: 1,
+        explanation: 'Electrical conductance is the reciprocal of resistance (Ohm) and its SI unit is Siemens (S), also formerly known as mho.'
+      },
+      {
+        id: 'GA4', section: 'General Awareness',
+        q: 'The "Poona Pact" of 1932 was signed between Mahatma Gandhi and which prominent Indian leader?',
+        options: ['Subhas Chandra Bose', 'Dr. B. R. Ambedkar', 'Jawaharlal Nehru', 'Sardar Vallabhbhai Patel'],
+        answer: 1,
+        explanation: 'Signed at Yerwada Central Jail on 24 September 1932 between Mahatma Gandhi and Dr. B. R. Ambedkar regarding reserved seats for the depressed classes.'
+      },
+      {
+        id: 'GA5', section: 'General Awareness',
+        q: 'Which organelle is commonly referred to as the "suicidal bag" of the cell due to its digestive hydrolytic enzymes?',
+        options: ['Ribosome', 'Golgi Apparatus', 'Lysosome', 'Peroxisome'],
+        answer: 2,
+        explanation: 'Lysosomes contain strong hydrolytic enzymes capable of digesting worn-out organelles or the entire cell during autolysis.'
+      },
+
+      // --- QUANTITATIVE APTITUDE ---
+      {
+        id: 'Q1', section: 'Quantitative Aptitude',
+        q: 'If x + (1/x) = 5, find the value of x³ + (1/x³).',
+        options: ['110', '125', '115', '140'],
+        answer: 0,
+        explanation: 'Using the identity x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = 5³ − 3(5) = 125 − 15 = 110.'
+      },
+      {
+        id: 'Q2', section: 'Quantitative Aptitude',
+        q: 'A shopkeeper marks an article 40% above its cost price and allows a discount of 25%. What is his net profit percentage?',
+        options: ['15%', '10%', '5%', '8%'],
+        answer: 2,
+        explanation: 'Let CP = 100. MP = 140. After 25% discount, SP = 140 × 0.75 = 105. Profit = 105 − 100 = 5%.'
+      },
+      {
+        id: 'Q3', section: 'Quantitative Aptitude',
+        q: 'If tan θ = 3/4 (where θ is an acute angle), what is the value of (sin θ + cos θ)?',
+        options: ['7/5', '1', '5/7', '4/5'],
+        answer: 0,
+        explanation: 'For a 3-4-5 right triangle, sin θ = 3/5 and cos θ = 4/5. Therefore, sin θ + cos θ = 3/5 + 4/5 = 7/5.'
+      },
+      {
+        id: 'Q4', section: 'Quantitative Aptitude',
+        q: 'A and B can complete a piece of work in 12 days and 18 days respectively. If they work together, in how many days will they finish the work?',
+        options: ['6.8 days', '7.2 days', '7.5 days', '8.0 days'],
+        answer: 1,
+        explanation: 'Combined 1-day work = 1/12 + 1/18 = (3 + 2)/36 = 5/36. Total time = 36/5 = 7.2 days.'
+      },
+      {
+        id: 'Q5', section: 'Quantitative Aptitude',
+        q: 'A train 240 meters long crosses a pole in 12 seconds. What is the speed of the train in km/h?',
+        options: ['64 km/h', '72 km/h', '80 km/h', '60 km/h'],
+        answer: 1,
+        explanation: 'Speed = 240 / 12 = 20 m/s. Converting to km/h: 20 × (18/5) = 72 km/h.'
+      },
+
+      // --- ENGLISH COMPREHENSION ---
+      {
+        id: 'E1', section: 'English Comprehension',
+        q: 'Identify the segment containing a grammatical error: "Neither the manager nor the employees was present at the annual review meeting."',
+        options: ['Neither the manager', 'nor the employees', 'was present', 'at the annual review meeting'],
+        answer: 2,
+        explanation: 'With "neither...nor", the verb agrees with the nearer subject ("employees", plural). Hence "was present" should be replaced with "were present".'
+      },
+      {
+        id: 'E2', section: 'English Comprehension',
+        q: 'Select the most appropriate SYNONYM of the given word: EPHEMERAL',
+        options: ['Perpetual', 'Transitory', 'Robust', 'Abundant'],
+        answer: 1,
+        explanation: '"Ephemeral" means lasting for a very short time, which matches "Transitory".'
+      },
+      {
+        id: 'E3', section: 'English Comprehension',
+        q: 'Select the most appropriate meaning of the given idiom: "To burn the midnight oil"',
+        options: ['To waste valuable resources', 'To work or study late into the night', 'To start a heated argument', 'To celebrate a sudden victory'],
+        answer: 1,
+        explanation: '"Burn the midnight oil" means to stay up late working or studying diligently.'
+      },
+      {
+        id: 'E4', section: 'English Comprehension',
+        q: 'Choose the correct passive voice form of: "The committee will announce the Tier-1 results tomorrow."',
+        options: [
+          'The Tier-1 results would be announced tomorrow by the committee.',
+          'The Tier-1 results are announced by the committee tomorrow.',
+          'The Tier-1 results will be announced by the committee tomorrow.',
+          'The Tier-1 results will have been announced by the committee tomorrow.'
+        ],
+        answer: 2,
+        explanation: 'Simple future active (will + V1) transforms to passive as (will + be + V3): "will be announced".'
+      },
+      {
+        id: 'E5', section: 'English Comprehension',
+        q: 'Select the option that can be used as a one-word substitute for: "A person who is indifferent to pleasure or pain"',
+        options: ['Cynic', 'Stoic', 'Altruist', 'Ascetic'],
+        answer: 1,
+        explanation: 'A "Stoic" is someone who endures pain or hardship without showing feelings or complaining.'
+      }
+    ];
+
+    /* -----------------------------------------
+       3. STATE & LOCALSTORAGE PERSISTENCE
+    ----------------------------------------- */
+    const state = {
+      shiftFilter: 'ALL',
+      dateFilter: 'ALL',
+      diffFilter: 'ALL',
+      statusFilter: 'ALL',
+      search: '',
+      attempts: JSON.parse(localStorage.getItem('cgl2026_attempts') || '{}'),
+      bookmarks: JSON.parse(localStorage.getItem('cgl2026_bookmarks') || '[]'),
+      cbt: null
+    };
+
+    const $ = (id) => document.getElementById(id);
+
+    /* -----------------------------------------
+       4. TOAST HELPER
+    ----------------------------------------- */
+    let toastTimer;
+    function showToast(msg) {
+      const el = $('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2500);
+    }
+
+    /* -----------------------------------------
+       5. LIGHT / DARK THEME SWITCHER
+    ----------------------------------------- */
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      localStorage.setItem('cgl2026_theme', theme);
+      $('themeIcon').textContent = theme === 'dark' ? '☀️' : '🌙';
+      $('themeLabel').textContent = theme === 'dark' ? 'Light Mode' : 'Dark Mode';
+    }
+
+    const initTheme = localStorage.getItem('cgl2026_theme') ||
+      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    applyTheme(initTheme);
+
+    $('themeToggle').addEventListener('click', () => {
+      const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+      showToast(`Switched to ${next === 'dark' ? 'Dark Focus' : 'Light Study'} Mode`);
+    });
+
+    /* -----------------------------------------
+       6. POPULATE FILTERS & KPI STATS
+    ----------------------------------------- */
+    function initDateDropdown() {
+      const sel = $('dateFilter');
+      EXAM_DATES.forEach(d => {
+        const opt = document.createElement('option');
+        opt.value = d;
+        opt.textContent = d;
+        sel.appendChild(opt);
+      });
+    }
+
+    function updateKPIs() {
+      const attemptEntries = Object.values(state.attempts);
+      const count = attemptEntries.length;
+      $('kpiAttempted').textContent = `${count} / ${SHIFTS.length}`;
+
+      if (count > 0) {
+        const avgScaled = attemptEntries.reduce((sum, a) => sum + a.scaled200, 0) / count;
+        const avgAcc = attemptEntries.reduce((sum, a) => sum + a.accuracy, 0) / count;
+        $('kpiAvgScore').textContent = avgScaled.toFixed(1);
+        $('kpiAccuracy').textContent = `${Math.round(avgAcc)}%`;
+      } else {
+        $('kpiAvgScore').textContent = '--';
+        $('kpiAccuracy').textContent = '--%';
+      }
+
+      $('kpiBookmarks').textContent = state.bookmarks.length;
+      const pill = $('bookmarkCountPill');
+      pill.textContent = state.bookmarks.length;
+      pill.classList.toggle('visible', state.bookmarks.length > 0);
+    }
+
+    /* -----------------------------------------
+       7. RENDER ALL 2026 SHIFTS GRID
+    ----------------------------------------- */
+    function getDifficultyBadgeClass(diff) {
+      if (diff === 'Easy-Moderate') return 'badge-emerald';
+      if (diff === 'Moderate') return 'badge-amber';
+      return 'badge-rose';
+    }
+
+    function renderShifts() {
+      const q = state.search.trim().toLowerCase();
+      const filtered = SHIFTS.filter(s => {
+        const isDone = Boolean(state.attempts[s.id]);
+        if (state.shiftFilter !== 'ALL' && String(s.shiftNum) !== state.shiftFilter) return false;
+        if (state.dateFilter !== 'ALL' && s.date !== state.dateFilter) return false;
+        if (state.diffFilter !== 'ALL' && s.difficulty !== state.diffFilter) return false;
+        if (state.statusFilter === 'completed' && !isDone) return false;
+        if (state.statusFilter === 'pending' && isDone) return false;
+        if (q) {
+          const hay = `${s.date} shift ${s.shiftNum} ${s.shiftLabel} ${s.difficulty}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      $('shiftCountLabel').textContent = `Showing ${filtered.length} of ${SHIFTS.length} shifts (30 Sept – 30 Oct 2026)`;
+
+      const grid = $('shiftsGrid');
+      if (!filtered.length) {
+        grid.innerHTML = `
+          <div class="empty-state">
+            <h3 style="margin-bottom:8px;">No matching shifts found</h3>
+            <p style="color:var(--text-secondary);margin-bottom:16px;">Adjust your date, shift, or difficulty filter to see more papers.</p>
+            <button class="btn btn-primary btn-sm" onclick="resetFilters()">Show All 36 Shifts</button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(s => {
+        const attempt = state.attempts[s.id];
+        return `
+          <article class="shift-card">
+            <div class="shift-top">
+              <div>
+                <div class="shift-date">${s.date}</div>
+                <div class="shift-time">${s.shiftLabel} • ${s.time}</div>
+              </div>
+              <span class="badge ${getDifficultyBadgeClass(s.difficulty)}">${s.difficulty}</span>
+            </div>
+
+            <div class="shift-badges">
+              <span class="badge badge-indigo">Tier-1 CBT</span>
+              <span class="badge badge-sky">4 Sections</span>
+              <span class="badge badge-violet">−0.50 Neg.</span>
+            </div>
+
+            <div class="shift-meta">
+              <div>
+                <strong>100 Qs</strong>
+                <span>200 Marks</span>
+              </div>
+              <div>
+                <strong>${s.goodAttempts}</strong>
+                <span>Good Attempts</span>
+              </div>
+              <div>
+                <strong>${s.normScore}</strong>
+                <span>Avg. Cutoff</span>
+              </div>
+            </div>
+
+            ${attempt ? `
+              <div class="shift-score-bar">
+                <span>✓ Best Score: ${attempt.scaled200.toFixed(1)} / 200</span>
+                <span>${attempt.accuracy}% Acc.</span>
+              </div>
+            ` : ''}
+
+            <div class="shift-actions">
+              <button class="btn btn-primary btn-sm" data-launch="${s.id}" data-mode="cbt">
+                ⏱️ ${attempt ? 'Re-Attempt CBT' : 'Start CBT Test'}
+              </button>
+              <button class="btn btn-secondary btn-sm" data-launch="${s.id}" data-mode="revision">
+                📘 Revision Mode
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function resetFilters() {
+      state.shiftFilter = 'ALL';
+      state.dateFilter = 'ALL';
+      state.diffFilter = 'ALL';
+      state.statusFilter = 'ALL';
+      state.search = '';
+      $('searchInput').value = '';
+      $('dateFilter').value = 'ALL';
+      $('difficultyFilter').value = 'ALL';
+      $('statusFilter').value = 'ALL';
+      document.querySelectorAll('#shiftPills .pill-btn').forEach(b => b.classList.toggle('active', b.dataset.shift === 'ALL'));
+      renderShifts();
+    }
+
+    /* -----------------------------------------
+       8. CBT EXAM & REVISION ENGINE
+    ----------------------------------------- */
+    function buildShiftQuestions(shift, subjectOnly = null) {
+      let pool = subjectOnly
+        ? QUESTION_BANK.filter(q => q.section === subjectOnly)
+        : [...QUESTION_BANK];
+
+      // Deterministic shift-specific rotation so each shift presents a fresh sequence
+      const offset = shift ? shift.seed % pool.length : 0;
+      const rotated = [...pool.slice(offset), ...pool.slice(0, offset)];
+      return rotated.map((q, idx) => ({
+        ...q,
+        uid: `${shift ? shift.id : 'sec'}-${q.id}`,
+        num: idx + 1
+      }));
+    }
+
+    function openCbtWorkspace({ shift = null, mode = 'cbt', subjectOnly = null }) {
+      const questions = buildShiftQuestions(shift, subjectOnly);
+      const activeSection = subjectOnly || 'All';
+
+      if (state.cbt && state.cbt.timerInterval) clearInterval(state.cbt.timerInterval);
+
+      state.cbt = {
+        shift,
+        subjectOnly,
+        mode, // 'cbt' or 'revision'
+        questions,
+        activeSection,
+        currentIdx: 0,
+        answers: {},     // uid -> selected option index
+        reviewed: new Set(),
+        submitted: false,
+        secondsLeft: subjectOnly ? 15 * 60 : 60 * 60,
+        timerInterval: null
+      };
+
+      const title = subjectOnly
+        ? `SSC CGL Tier-1 2026 — ${subjectOnly} Rapid Drill`
+        : `SSC CGL Tier-1 • ${shift.date} (${shift.shiftLabel})`;
+
+      $('cbtHeaderTitle').textContent = title;
+      updateCbtHeaderMode();
+      renderCbtSectionsBar();
+      renderCbtWorkspace();
+
+      $('cbtOverlay').classList.add('open');
+      document.body.classList.add('lock-scroll');
+      startCbtTimer();
+    }
+
+    function updateCbtHeaderMode() {
+      const c = state.cbt;
+      if (!c) return;
+      $('cbtHeaderSub').textContent = c.mode === 'cbt'
+        ? 'Timed CBT Mode • +2 Correct / −0.50 Incorrect • Instant Solutions on Submit'
+        : 'Revision Mode • Instant Answer Reveal & Step-by-Step Explanations';
+      $('toggleModeBtn').textContent = c.mode === 'cbt' ? 'Switch to Revision Mode' : 'Switch to CBT Mode';
+      $('cbtTimerBox').style.display = c.mode === 'cbt' && !c.submitted ? 'inline-flex' : 'none';
+      $('submitPaperBtn').style.display = c.submitted ? 'none' : 'inline-flex';
+    }
+
+    function startCbtTimer() {
+      const c = state.cbt;
+      if (!c) return;
+      clearInterval(c.timerInterval);
+      renderTimer();
+      c.timerInterval = setInterval(() => {
+        if (c.submitted || c.mode !== 'cbt') return;
+        c.secondsLeft--;
+        renderTimer();
+        if (c.secondsLeft <= 0) {
+          clearInterval(c.timerInterval);
+          submitPaper();
+        }
+      }, 1000);
+    }
+
+    function renderTimer() {
+      if (!state.cbt) return;
+      const mins = String(Math.floor(state.cbt.secondsLeft / 60)).padStart(2, '0');
+      const secs = String(state.cbt.secondsLeft % 60).padStart(2, '0');
+      $('cbtTimerText').textContent = `${mins}:${secs}`;
+    }
+
+    function renderCbtSectionsBar() {
+      const c = state.cbt;
+      const bar = $('cbtSectionsBar');
+      if (c.subjectOnly) {
+        bar.innerHTML = `<button class="sec-tab active">${c.subjectOnly} (${c.questions.length} Qs)</button>`;
+        return;
+      }
+      const tabs = ['All', ...SECTIONS];
+      bar.innerHTML = tabs.map(sec => {
+        const cnt = sec === 'All' ? c.questions.length : c.questions.filter(q => q.section === sec).length;
+        return `<button class="sec-tab ${c.activeSection === sec ? 'active' : ''}" data-sec="${sec}">${sec} (${cnt})</button>`;
+      }).join('');
+    }
+
+    function getVisibleIndices() {
+      const c = state.cbt;
+      if (c.activeSection === 'All' || c.subjectOnly) {
+        return c.questions.map((_, i) => i);
+      }
+      return c.questions.reduce((arr, q, i) => {
+        if (q.section === c.activeSection) arr.push(i);
+        return arr;
+      }, []);
+    }
+
+    function isBookmarked(qId) {
+      return state.bookmarks.some(b => b.id === qId);
+    }
+
+    function toggleBookmark(qObj) {
+      const exists = isBookmarked(qObj.id);
+      if (exists) {
+        state.bookmarks = state.bookmarks.filter(b => b.id !== qObj.id);
+        showToast('Removed from Revision Notebook');
+      } else {
+        state.bookmarks.unshift({
+          id: qObj.id,
+          section: qObj.section,
+          q: qObj.q,
+          answerText: qObj.options[qObj.answer],
+          explanation: qObj.explanation
+        });
+        showToast('Saved to Revision Notebook');
+      }
+      localStorage.setItem('cgl2026_bookmarks', JSON.stringify(state.bookmarks));
+      updateKPIs();
+      if (state.cbt && !state.cbt.submitted) renderCbtWorkspace();
+    }
+
+    function renderCbtWorkspace() {
+      const c = state.cbt;
+      const body = $('cbtBody');
+
+      if (c.submitted) {
+        renderScorecard();
+        return;
+      }
+
+      const visible = getVisibleIndices();
+      if (!visible.includes(c.currentIdx)) {
+        c.currentIdx = visible[0] || 0;
+      }
+
+      const q = c.questions[c.currentIdx];
+      const chosen = c.answers[q.uid];
+      const reveal = c.mode === 'revision' && chosen !== undefined;
+      const saved = isBookmarked(q.id);
+      const isReviewed = c.reviewed.has(q.uid);
+      const posInVisible = visible.indexOf(c.currentIdx);
+
+      const letters = ['A', 'B', 'C', 'D'];
+
+      body.innerHTML = `
+        <div class="question-pane">
+          <div class="q-meta-bar">
+            <div class="q-number">
+              <span>Question ${c.currentIdx + 1} of ${c.questions.length}</span>
+              <span class="badge badge-indigo">${q.section}</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;">
+              <span class="badge badge-emerald">+2.0</span>
+              <span class="badge badge-rose">−0.50</span>
+              <button class="btn btn-secondary btn-sm" id="bookmarkQBtn">
+                ${saved ? '★ Saved' : '☆ Save Q'}
+              </button>
+            </div>
+          </div>
+
+          <div class="q-text">${q.q}</div>
+
+          <div class="options-list">
+            ${q.options.map((opt, idx) => {
+              let cls = '';
+              if (reveal) {
+                if (idx === q.answer) cls = 'correct';
+                else if (idx === chosen) cls = 'wrong';
+              } else if (chosen === idx) {
+                cls = 'selected';
+              }
+              return `
+                <button class="option-btn ${cls}" data-opt="${idx}">
+                  <span class="opt-letter">${letters[idx]}</span>
+                  <span>${opt}</span>
+                </button>
+              `;
+            }).join('')}
+          </div>
+
+          <div class="solution-box ${reveal ? 'visible' : ''}">
+            <strong>${chosen === q.answer ? '✓ Correct Answer' : `✕ Correct Option: (${letters[q.answer]})`}</strong>
+            <p>${q.explanation}</p>
+          </div>
+
+          <div class="q-footer">
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button class="btn btn-secondary btn-sm" id="markReviewBtn">
+                ${isReviewed ? '★ Marked for Review' : '⚑ Mark for Review'}
+              </button>
+              <button class="btn btn-secondary btn-sm" id="clearRespBtn">Clear Response</button>
+            </div>
+            <div style="display:flex;gap:8px;">
+              <button class="btn btn-secondary btn-sm" id="prevQBtn" ${posInVisible <= 0 ? 'disabled style="opacity:0.45;cursor:not-allowed;"' : ''}>← Previous</button>
+              <button class="btn btn-primary btn-sm" id="nextQBtn">
+                ${posInVisible >= visible.length - 1 ? 'Finish Section ✓' : 'Save & Next →'}
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="palette-pane">
+          <h3>Question Palette</h3>
+          <div class="palette-legend">
+            <span class="legend-item"><span class="dot" style="background:var(--emerald)"></span> Answered</span>
+            <span class="legend-item"><span class="dot" style="background:var(--violet)"></span> Review</span>
+            <span class="legend-item"><span class="dot" style="background:var(--bg-elevated);border:1px solid var(--border-strong)"></span> Unanswered</span>
+            <span class="legend-item"><span class="dot" style="background:var(--rose)"></span> Wrong (Rev)</span>
+          </div>
+          <div class="palette-grid">
+            ${visible.map(i => {
+              const item = c.questions[i];
+              const ans = c.answers[item.uid];
+              let st = '';
+              if (c.reviewed.has(item.uid)) st = 'review';
+              else if (ans !== undefined) {
+                st = (c.mode === 'revision' && ans !== item.answer) ? 'wrong-rev' : 'answered';
+              }
+              return `<button class="pal-btn ${st} ${i === c.currentIdx ? 'current' : ''}" data-jump="${i}">${i + 1}</button>`;
+            }).join('')}
+          </div>
+          <div style="font-size:0.78rem;color:var(--text-muted);border-top:1px solid var(--border-subtle);padding-top:12px;">
+            Answered: <strong>${Object.keys(c.answers).length}</strong> / ${c.questions.length}
+          </div>
+        </aside>
+      `;
+
+      // Bind interactive workspace controls
+      body.querySelectorAll('[data-opt]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          c.answers[q.uid] = Number(btn.dataset.opt);
+          renderCbtWorkspace();
+        });
+      });
+
+      body.querySelectorAll('[data-jump]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          c.currentIdx = Number(btn.dataset.jump);
+          renderCbtWorkspace();
+        });
+      });
+
+      $('bookmarkQBtn').addEventListener('click', () => toggleBookmark(q));
+
+      $('markReviewBtn').addEventListener('click', () => {
+        if (c.reviewed.has(q.uid)) c.reviewed.delete(q.uid);
+        else c.reviewed.add(q.uid);
+        renderCbtWorkspace();
+      });
+
+      $('clearRespBtn').addEventListener('click', () => {
+        delete c.answers[q.uid];
+        renderCbtWorkspace();
+      });
+
+      $('prevQBtn').addEventListener('click', () => {
+        if (posInVisible > 0) {
+          c.currentIdx = visible[posInVisible - 1];
+          renderCbtWorkspace();
+        }
+      });
+
+      $('nextQBtn').addEventListener('click', () => {
+        if (posInVisible < visible.length - 1) {
+          c.currentIdx = visible[posInVisible + 1];
+          renderCbtWorkspace();
+        } else {
+          submitPaper();
+        }
+      });
+    }
+
+    function submitPaper() {
+      const c = state.cbt;
+      if (!c) return;
+      clearInterval(c.timerInterval);
+      c.submitted = true;
+      updateCbtHeaderMode();
+
+      let correct = 0, wrong = 0, skipped = 0;
+      c.questions.forEach(q => {
+        const ans = c.answers[q.uid];
+        if (ans === undefined) skipped++;
+        else if (ans === q.answer) correct++;
+        else wrong++;
+      });
+
+      const rawScore = (correct * 2) - (wrong * 0.5);
+      const maxRaw = c.questions.length * 2;
+      const scaled200 = Math.max(0, (rawScore / maxRaw) * 200);
+      const attempted = correct + wrong;
+      const accuracy = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+      c.result = { correct, wrong, skipped, rawScore, maxRaw, scaled200, accuracy };
+
+      if (c.shift) {
+        const prev = state.attempts[c.shift.id];
+        if (!prev || scaled200 >= prev.scaled200) {
+          state.attempts[c.shift.id] = { scaled200, accuracy, date: new Date().toLocaleDateString() };
+          localStorage.setItem('cgl2026_attempts', JSON.stringify(state.attempts));
+        }
+        updateKPIs();
+        renderShifts();
+      }
+
+      renderScorecard();
+    }
+
+    function renderScorecard() {
+      const c = state.cbt;
+      const r = c.result;
+      const letters = ['A', 'B', 'C', 'D'];
+
+      $('cbtBody').innerHTML = `
+        <div class="scorecard">
+          <span class="badge badge-indigo" style="margin-bottom:12px;">Performance Analysis</span>
+          <h2 style="font-size:1.55rem;font-weight:800;margin-bottom:18px;">Paper Submitted Successfully</h2>
+
+          <div class="score-ring">
+            <strong>${r.scaled200.toFixed(1)}</strong>
+            <span>OUT OF 200</span>
+          </div>
+          <p style="font-size:0.86rem;color:var(--text-secondary);">
+            Raw Score: <strong>${r.rawScore.toFixed(1)} / ${r.maxRaw}</strong> (Scaled to 200-mark Tier-1 standard)
+          </p>
+
+          <div class="score-stats">
+            <div class="score-stat-box">
+              <strong style="color:var(--emerald)">${r.correct}</strong>
+              <span>Correct (+2)</span>
+            </div>
+            <div class="score-stat-box">
+              <strong style="color:var(--rose)">${r.wrong}</strong>
+              <span>Wrong (−0.5)</span>
+            </div>
+            <div class="score-stat-box">
+              <strong style="color:var(--text-muted)">${r.skipped}</strong>
+              <span>Skipped</span>
+            </div>
+            <div class="score-stat-box">
+              <strong style="color:var(--accent)">${r.accuracy}%</strong>
+              <span>Accuracy</span>
+            </div>
+          </div>
+
+          <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:28px;">
+            <button class="btn btn-primary" id="reviewSolutionsBtn">Review All Solutions</button>
+            <button class="btn btn-secondary" id="exitAfterScoreBtn">Back to All Shifts</button>
+          </div>
+
+          <div style="text-align:left;border-top:1px solid var(--border-subtle);padding-top:20px;">
+            <h3 style="font-size:1rem;font-weight:800;margin-bottom:14px;">Quick Answer Key &amp; Explanations</h3>
+            ${c.questions.map((q, i) => {
+              const userAns = c.answers[q.uid];
+              const statusBadge = userAns === undefined
+                ? '<span class="badge badge-amber">Skipped</span>'
+                : userAns === q.answer
+                  ? '<span class="badge badge-emerald">Correct</span>'
+                  : '<span class="badge badge-rose">Incorrect</span>';
+              return `
+                <div class="bookmark-item">
+                  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;flex-wrap:wrap;">
+                    <strong>Q${i + 1}. [${q.section}]</strong>
+                    ${statusBadge}
+                  </div>
+                  <p style="font-size:0.9rem;font-weight:600;margin-bottom:6px;">${q.q}</p>
+                  <p style="font-size:0.83rem;color:var(--emerald);font-weight:700;margin-bottom:4px;">
+                    Correct Answer: (${letters[q.answer]}) ${q.options[q.answer]}
+                  </p>
+                  <p style="font-size:0.82rem;color:var(--text-secondary);">${q.explanation}</p>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+
+      $('reviewSolutionsBtn').addEventListener('click', () => {
+        c.submitted = false;
+        c.mode = 'revision';
+        c.currentIdx = 0;
+        updateCbtHeaderMode();
+        renderCbtWorkspace();
+      });
+
+      $('exitAfterScoreBtn').addEventListener('click', closeCbtWorkspace);
+    }
+
+    function closeCbtWorkspace() {
+      if (state.cbt && state.cbt.timerInterval) clearInterval(state.cbt.timerInterval);
+      $('cbtOverlay').classList.remove('open');
+      document.body.classList.remove('lock-scroll');
+      state.cbt = null;
+    }
+
+    /* -----------------------------------------
+       9. REVISION NOTEBOOK (BOOKMARKS MODAL)
+    ----------------------------------------- */
+    function openBookmarksModal() {
+      const list = $('bookmarksList');
+      if (!state.bookmarks.length) {
+        list.innerHTML = `
+          <div style="text-align:center;padding:36px 12px;color:var(--text-secondary);">
+            <p style="font-weight:700;margin-bottom:6px;">Your Revision Notebook is empty</p>
+            <p style="font-size:0.84rem;">Open any shift paper and click <strong>"☆ Save Q"</strong> on tough questions to build your custom revision list.</p>
+          </div>
+        `;
+      } else {
+        list.innerHTML = state.bookmarks.map(b => `
+          <div class="bookmark-item">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+              <span class="badge badge-indigo">${b.section}</span>
+              <button class="btn btn-secondary btn-sm" data-remove-bm="${b.id}">Remove</button>
+            </div>
+            <p style="font-weight:700;font-size:0.92rem;margin-bottom:6px;">${b.q}</p>
+            <p style="font-size:0.84rem;color:var(--emerald);font-weight:700;margin-bottom:4px;">Answer: ${b.answerText}</p>
+            <p style="font-size:0.82rem;color:var(--text-secondary);">${b.explanation}</p>
+          </div>
+        `).join('');
+
+        list.querySelectorAll('[data-remove-bm]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.bookmarks = state.bookmarks.filter(item => item.id !== btn.dataset.removeBm);
+            localStorage.setItem('cgl2026_bookmarks', JSON.stringify(state.bookmarks));
+            updateKPIs();
+            openBookmarksModal();
+            showToast('Question removed from notebook');
+          });
+        });
+      }
+      $('bookmarksBackdrop').classList.add('open');
+      document.body.classList.add('lock-scroll');
+    }
+
+    function closeBookmarksModal() {
+      $('bookmarksBackdrop').classList.remove('open');
+      if (!$('cbtOverlay').classList.contains('open')) document.body.classList.remove('lock-scroll');
+    }
+
+    /* -----------------------------------------
+       10. EVENT LISTENERS & NAVIGATION
+    ----------------------------------------- */
+    $('shiftsGrid').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-launch]');
+      if (!btn) return;
+      const shift = SHIFTS.find(s => s.id === btn.dataset.launch);
+      if (shift) openCbtWorkspace({ shift, mode: btn.dataset.mode });
+    });
+
+    document.querySelectorAll('.subject-card').forEach(card => {
+      card.addEventListener('click', () => {
+        openCbtWorkspace({ mode: 'revision', subjectOnly: card.dataset.subject });
+      });
+    });
+
+    $('cbtSectionsBar').addEventListener('click', (e) => {
+      const tab = e.target.closest('[data-sec]');
+      if (!tab || !state.cbt) return;
+      state.cbt.activeSection = tab.dataset.sec;
+      renderCbtSectionsBar();
+      renderCbtWorkspace();
+    });
+
+    $('toggleModeBtn').addEventListener('click', () => {
+      if (!state.cbt) return;
+      state.cbt.mode = state.cbt.mode === 'cbt' ? 'revision' : 'cbt';
+      updateCbtHeaderMode();
+      renderCbtWorkspace();
+      showToast(`Switched to ${state.cbt.mode === 'cbt' ? 'Timed CBT' : 'Instant Revision'} Mode`);
+    });
+
+    $('submitPaperBtn').addEventListener('click', submitPaper);
+    $('closeCbtBtn').addEventListener('click', closeCbtWorkspace);
+
+    // Filter Controls
+    $('searchInput').addEventListener('input', (e) => { state.search = e.target.value; renderShifts(); });
+    $('dateFilter').addEventListener('change', (e) => { state.dateFilter = e.target.value; renderShifts(); });
+    $('difficultyFilter').addEventListener('change', (e) => { state.diffFilter = e.target.value; renderShifts(); });
+    $('statusFilter').addEventListener('change', (e) => { state.statusFilter = e.target.value; renderShifts(); });
+    $('resetFiltersBtn').addEventListener('click', resetFilters);
+
+    $('shiftPills').addEventListener('click', (e) => {
+      const pill = e.target.closest('.pill-btn');
+      if (!pill) return;
+      document.querySelectorAll('#shiftPills .pill-btn').forEach(b => b.classList.remove('active'));
+      pill.classList.add('active');
+      state.shiftFilter = pill.dataset.shift;
+      renderShifts();
+    });
+
+    // Quick Actions
+    $('heroStartLatestBtn').addEventListener('click', () => openCbtWorkspace({ shift: SHIFTS[0], mode: 'cbt' }));
+    $('navQuickTest').addEventListener('click', () => openCbtWorkspace({ shift: SHIFTS[0], mode: 'cbt' }));
+    $('navBookmarks').addEventListener('click', openBookmarksModal);
+    $('openBookmarksBtn').addEventListener('click', openBookmarksModal);
+    $('closeBookmarksBtn').addEventListener('click', closeBookmarksModal);
+    $('bookmarksBackdrop').addEventListener('click', (e) => {
+      if (e.target === $('bookmarksBackdrop')) closeBookmarksModal();
+    });
+
+    // Mobile Drawer
+    function openDrawer() {
+      $('mobileDrawer').classList.add('open');
+      $('drawerBackdrop').classList.add('open');
+      document.body.classList.add('lock-scroll');
+    }
+    function closeDrawer() {
+      $('mobileDrawer').classList.remove('open');
+      $('drawerBackdrop').classList.remove('open');
+      document.body.classList.remove('lock-scroll');
+    }
+    $('openDrawerBtn').addEventListener('click', openDrawer);
+    $('closeDrawerBtn').addEventListener('click', closeDrawer);
+    $('drawerBackdrop').addEventListener('click', closeDrawer);
+    $('drawerShiftsLink').addEventListener('click', closeDrawer);
+    $('drawerSubjectsLink').addEventListener('click', closeDrawer);
+    $('drawerQuickTest').addEventListener('click', () => { closeDrawer(); openCbtWorkspace({ shift: SHIFTS[0], mode: 'cbt' }); });
+    $('drawerBookmarks').addEventListener('click', () => { closeDrawer(); openBookmarksModal(); });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if ($('bookmarksBackdrop').classList.contains('open')) closeBookmarksModal();
+        else if ($('mobileDrawer').classList.contains('open')) closeDrawer();
+      }
+    });
+
+    /* -----------------------------------------
+       11. INITIALIZE APP
+    ----------------------------------------- */
+    initDateDropdown();
+    updateKPIs();
+    renderShifts();
+  </script>
+</body>
+</html>
